@@ -5,7 +5,7 @@ export default function SiteNav() {
     <nav className="nav">
       <div className="nav-inner">
         <Link href="/" className="nav-brand">
-          <img src="/yumei-logo.png" alt="育玫 logo" width={44} height={44} style={{ objectFit: 'contain' }} />
+          <img src="/yumei-avatar.png" alt="育玫" width={44} height={44} style={{ objectFit: 'contain' }} />
           <div className="nav-brand-text">
             育玫 Yumei
             <span className="nav-brand-sub">陪老闆看見自己公司</span>
