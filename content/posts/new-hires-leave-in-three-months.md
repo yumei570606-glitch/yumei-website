@@ -76,3 +76,4 @@ tags: []
 延伸閱讀：
 - [90天試用期，新人在意的三件事](/posts/what-new-hires-watch/)
 - [一直找錯人不是你的眼光不好](/posts/wrong-hire-not-your-fault/)
+- [沒犯錯的員工，該不該留](/posts/should-you-keep-this-employee/)
