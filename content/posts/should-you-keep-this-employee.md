@@ -84,3 +84,4 @@ tags: []
 延伸閱讀：
 - [一直找錯人不是你的眼光不好](/posts/wrong-hire-not-your-fault/)
 - [新人待不到三個月就走](/posts/new-hires-leave-in-three-months/)
+- [不再憑感覺看員工](/posts/judge-employees-by-results/)

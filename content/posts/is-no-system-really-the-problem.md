@@ -88,3 +88,4 @@ tags: []
 - [交出去的事又收回來](/posts/why-delegated-work-comes-back/)
 - [一直找錯人，不是你的眼光不好](/posts/wrong-hire-not-your-fault/)
 - [90天試用期，新人在意的三件事](/posts/what-new-hires-watch/)
+- [不再憑感覺看員工](/posts/judge-employees-by-results/)
