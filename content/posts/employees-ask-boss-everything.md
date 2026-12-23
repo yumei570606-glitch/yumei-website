@@ -75,4 +75,4 @@ tags: []
 
 延伸閱讀：
 - [交出去的事又收回來](/posts/why-delegated-work-comes-back/)
-- [中小企業沒制度，真的是問題嗎？](/posts/is-no-system-really-the-problem/)
+- [中小企業沒制度怎麼辦？先看三件事](/posts/is-no-system-really-the-problem/)

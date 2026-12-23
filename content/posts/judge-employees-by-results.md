@@ -65,4 +65,4 @@ tags: []
 
 延伸閱讀：
 - [沒犯錯的員工，該不該留](/posts/should-you-keep-this-employee/)
-- [中小企業沒制度，真的是問題嗎？](/posts/is-no-system-really-the-problem/)
+- [中小企業沒制度怎麼辦？先看三件事](/posts/is-no-system-really-the-problem/)
